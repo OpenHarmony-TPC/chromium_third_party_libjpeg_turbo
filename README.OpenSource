@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libjpeg-turbo",
+        "License": "IJG;BSD-3-Clause;Zlib",
+        "License File": "LICENSE.md;LICENSE.md;LICENSE.md",
+        "Version Number": "3.1.0",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo.git@6383cf609c1f63c18af0f59b2738caa0c6c7e379",
+        "Description": "第三方软件libjpeg-turbo，JPEG图像编解码器库"
+    }
+]
